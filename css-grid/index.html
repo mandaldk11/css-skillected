@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css-grid crash course</title>
+    <style>
+        .container {
+            height: 90vh;
+            width: 90vw;
+            background-color: rgba(197, 57, 57, 0.856);
+            display: grid;
+            /* grid-template-columns: 120px 120px 120px; */
+            /* grid-template-columns: 1fr 1fr 1fr; */
+            grid-template-columns: repeat(3, 1fr);
+            /* grid-template-rows: 120px 120px 120px; */
+            grid-template-rows: 1fr 1fr 1fr;
+            row-gap: 10px;
+            column-gap: 30px;
+        }
+        
+        .item {
+            /* height: 10vh;
+            width: 10vw; */
+            background-color: rgba(32, 218, 94, 0.856);
+            margin: 5px;
+        }
+        
+        .item1 {
+            /* grid-column-start: 1;
+            grid-column-end: 4; */
+            grid-column: 1/span4;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item item1"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+    </div>
+</body>
+
+</html>

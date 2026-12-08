@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psudo selectors in css</title>
+    <style>
+        /* a:link {
+            color: rgb(255, 0, 0);
+        }
+        /* a:visited {
+            color: rgb(7, 179, 35);
+        } */
+        /* a:active {
+            color: aqua;
+        } */
+        /* #myBtn:hover {
+            background-color: blue;
+            color: brown;
+        } */
+        /* */
+        /* ul li:first-child {
+            background-color: blue;
+        }
+        
+        ul li:last-child {
+            background-color: rgb(21, 255, 0);
+        }
+        
+        ul li:nth-child(1) {
+            background-color: aqua;
+        } */
+        /* 2) psudeo element selector- */
+        
+        h1::first-letter {
+            color: rgb(185, 32, 32);
+        }
+        
+        p::first-line {
+            color: rgb(74, 13, 131);
+            /* background-color: aqua; */
+            text-decoration: underline;
+        }
+        
+        h1::before {
+            content: "i am good boy ";
+        }
+        
+        h1::after {
+            content: ' good teacher';
+        }
+        
+        label::after {
+            content: "*";
+            color: red;
+            font-size: 10px;
+        }
+        
+         ::selection {
+            background-color: rgb(33, 187, 45);
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Psudo selector= 1) pseudo class selector 2)psudo element selectors -->
+    <h1>Hello Css</h1>
+    <label for="user">Username</label>
+    <input id="user" type="text" class="inputElement">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque quisquam mollitia natus temporibus quam! Eum nemo ex eligendi natus perferendis voluptatibus hic pariatur officia iure. Cum corporis minus dignissimos accusantium, mollitia non! Officiis,
+        facere mollitia. In natus tempore quod doloribus fugiat magnam suscipit mollitia ipsam. Officia exercitationem et nulla, praesentium pariatur minus molestiae incidunt nam alias dolore dicta molestias perferendis totam cum eligendi voluptatibus?
+        Aperiam aut unde non voluptates accusamus dolore ex doloribus ut possimus ab exercitationem beatae dolorem repellat iure quia amet sapiente obcaecati, qui sed reiciendis enim quas esse illum. Optio dignissimos impedit temporibus rem error, mollitia
+        laboriosam? Tempore mollitia modi, in, quisquam facilis fuga explicabo voluptatibus blanditiis optio temporibus asperiores cumque. Quas nulla officiis odio quisquam perspiciatis perferendis eos nam cumque recusandae. Ad nisi atque qui debitis
+        animi dolor suscipit quia esse. Assumenda quas dignissimos quia, eos unde dolorum fuga, soluta iure dolore laborum nesciunt placeat reiciendis harum doloremque. Quos ipsa rerum possimus fugiat odit dignissimos id doloremque molestias enim nostrum
+        reiciendis quia, facere eius adipisci, voluptatibus nihil delectus repudiandae reprehenderit. Ipsam possimus sint corrupti dolores quo beatae temporibus in, vitae quas similique harum explicabo quisquam repellendus voluptatum! Voluptatem, laboriosam
+        sapiente nam fuga accusantium natus consequuntur nesciunt.</p>
+    <!-- <a href="https://www.flipkart.com/" target="_blank">go to flipkart</a>
+    <a href="https://www.facebook.com/" target="_blank">go to fb</a>
+    <button id="myBtn">Click-Me</button> -->
+    <!-- <ul>
+        <li class="box">first</li>
+        <li class="box">second</li>
+        <li class="box">third</li>
+        <li class="box">fourth</li>
+        <li class="box">fifth</li>
+    </ul> -->
+</body>
+
+</html>
