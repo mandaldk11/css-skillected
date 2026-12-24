@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in css</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* .container {
+            height: 30px;
+            width: 100px;
+            background-color: brown;
+            animation-name: youtubeAnimation;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+            /* animation-delay: 5s; */
+        /* animation-timing-function: steps(5); */
+        /* animation-timing-function: ease-in; */
+        /* } */
+        /* defining animations */
+        /* @keyframes youtubeAnimation {
+            from {
+                width: 0px;
+            }
+            to {
+                width: 100vw;
+            }
+        } */
+        /* Alternate */
+        /* @keyframes youtubeAnimation {
+            0% {
+                width: 0px;
+            }
+            25% {
+                width: 25vw;
+            }
+            50% {
+                width: 50vw;
+                background-color: green;
+                /* height: 300px; */
+        /* } */
+        /* 75% {
+        width: 75vw;
+        background-color: green
+    }
+    100% {
+        width: 100vw;
+        background-color: green;
+        border: 5px solid black
+    }
+} */
+        
+        .container {
+            height: 100px;
+            width: 100px;
+            background-color: greenyellow;
+            border-radius: 50%;
+            border: 1px solid grey;
+            margin-top: 100px;
+            animation: movingCircle 5s ease-in infinite normal;
+        }
+        
+        @keyframes movingCircle {
+            from {
+                transform: translateX(0px);
+            }
+            to {
+                transform: translateX(600px) rotate(90deg);
+            }
+        }
+        
+        .container:hover {
+            animation-play-state: paused;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">Hello</div>
+</body>
+
+</html>
